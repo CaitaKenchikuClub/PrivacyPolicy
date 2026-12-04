@@ -8,6 +8,7 @@ GitHub Pages で公開し、各ゲームのアプリ内リンク・Google Play�
 | ゲーム | フォルダ | 公開 URL |
 |---|---|---|
 | ブロッ校長！（Android） | [`burokocho/`](burokocho/) | https://caitakenchikuclub.github.io/PrivacyPolicy/burokocho/ |
+| ノベル・パレット（Android・Web版） | [`novelpalette/`](novelpalette/) | https://caitakenchikuclub.github.io/PrivacyPolicy/novelpalette/ |
 
 ## フォルダ構成
 
@@ -17,6 +18,8 @@ burokocho/                      ブロッ校長！
   index.html                    プライバシーポリシー本体（日本語・英語）
   assets/fonts/                 ページで使うフォント（SIL OFL 1.1。各フォルダの OFL.txt は削除・変更しない）
   assets/icons/favicon-32.png   ブラウザのタブのアイコン
+novelpalette/                   ノベル・パレット ―あなたの小説のはじめかた―
+  index.html                    プライバシーポリシー本体（日本語・英語。フォントは端末のものを使う）
 ```
 
 ## 新しいゲームを追加するとき
