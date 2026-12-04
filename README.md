@@ -8,7 +8,7 @@ GitHub Pages で公開し、各ゲームのアプリ内リンク・Google Play�
 | ゲーム | フォルダ | 公開 URL |
 |---|---|---|
 | ブロッ校長！（Android） | [`burokocho/`](burokocho/) | https://caitakenchikuclub.github.io/PrivacyPolicy/burokocho/ |
-| ノベル・パレット（Android・Web版） | [`novelpalette/`](novelpalette/) | https://caitakenchikuclub.github.io/PrivacyPolicy/novelpalette/ |
+| ノベル・パレット（Android） | [`novelpalette/`](novelpalette/) | https://caitakenchikuclub.github.io/PrivacyPolicy/novelpalette/ |
 
 ## フォルダ構成
 
