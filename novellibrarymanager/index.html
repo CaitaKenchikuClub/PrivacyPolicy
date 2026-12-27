@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>プライバシーポリシー｜Novel Library Manager</title>
+<style>
+/* 外部のフォントは読みこまない（README の決まり）。端末のゴシック体を使う */
+:root{--bg:#e9eee8;--ink:#24352c;--accent:#2f6b4f;--paper:#fbfcf8;--line:#d5ddd3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;line-height:1.8;
+  padding:max(16px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom))}
+main{max-width:720px;margin:0 auto;background:var(--paper);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 22px rgba(0,0,0,.08);padding:24px 20px 28px}
+h1{font-weight:700;color:var(--accent);font-size:26px;line-height:1.3;margin:0 0 4px}
+h2{font-size:18px;font-weight:700;margin:28px 0 8px;padding-bottom:4px;border-bottom:2px solid var(--line)}
+h3{font-size:15px;font-weight:700;margin:16px 0 4px}
+p,li{font-size:15px;margin:0 0 8px}
+ul{padding-left:1.4em;margin:0 0 8px}
+a{color:var(--accent);font-weight:700;word-break:break-all}
+.meta{font-size:13px;opacity:.8;margin-bottom:16px}
+.lang{font-size:13px;margin-bottom:8px}
+hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
+</style>
+</head>
+<body>
+<main>
+<p class="lang"><a href="#en">English version below</a></p>
+<h1>プライバシーポリシー</h1>
+<p class="meta">Novel Library Manager（小説の執筆ツール。ブラウザ版・ローカル版）<br>運営者：けんちくぶ！<br>制定日：2026年12月27日</p>
+
+<p>けんちくぶ！（以下「運営者」）は、小説の執筆ツール「Novel Library Manager」（以下「本ツール」）での利用者の情報の取り扱いについて、以下のとおり定めます。本ツールには、ブラウザで開いて使う「ブラウザ版」と、自分のパソコンで動かす「ローカル版」があります。</p>
+
+<h2>1. 運営者が集める情報</h2>
+<p>本ツールには、会員登録やログインの機能はありません。運営者は、利用者の本名・メールアドレス・電話番号・位置情報などを集めていません。</p>
+<p>本ツールで書いた原稿や作品の情報を、運営者のサーバーに送ることはありません。ブラウザ版には、原稿を受け取るサーバーの仕組みがありません（画面のファイルを配信するだけです）。また、本ツールには広告やアクセス解析の仕組みはありません。</p>
+
+<h2>2. 端末の中だけに保存する情報</h2>
+<h3>ブラウザ版</h3>
+<p>ブラウザ版は、次の情報を利用者のブラウザの中に保存します。</p>
+<ul>
+<li>設定で「この端末のブラウザに保存する」をオンにしたとき：作品・話・章の原稿と作品の情報、ごみ箱、話の編集履歴（ブラウザの IndexedDB）</li>
+<li>表示の設定（テーマ・フォント・文字の大きさ・ツールバーなど）と、保存の確認や同期ファイルの書き出しのすすめを表示したかどうかの記録（ブラウザのローカルストレージ）</li>
+</ul>
+<p>保存をオフにしているときは、原稿はそのタブの中（メモリ）にだけあり、ページを閉じると消えます。保存した原稿は、設定の「この端末のデータをすべて消す」や、ブラウザのサイトのデータの削除で消えます。別の端末やブラウザと自動でそろうことはありません。</p>
+<h3>ローカル版</h3>
+<p>ローカル版は、利用者のパソコンの中で動き、原稿と設定をそのパソコンの中のデータベースに保存します。</p>
+
+<h2>3. 利用者が自分で書き出すファイル</h2>
+<p>同期ファイル・作品データ・TXT・印刷用データなど、本ツールから書き出したファイルは、利用者の端末に保存されます。その後の保存先（Google ドライブなど）や受け渡しは、利用者が自分で管理するものです。設定などにある「Google ドライブを開く」は、新しいタブで Google ドライブを開くだけで、本ツールが Google ドライブに接続したり、ファイルを送ったりすることはありません。</p>
+<p>「小説家になろう」から書き出した ZIP や、作品データ・同期ファイルの読み込みは、利用者の端末の中だけで行います。</p>
+
+<h2>4. 外部への情報の送信</h2>
+<h3>ページの配信（ブラウザ版）</h3>
+<p>ブラウザ版は、Cloudflare, Inc. のサービス「Cloudflare Workers」で配信しています。ページを開くとき、配信のために、利用者の IP アドレス・ブラウザの種類・開いたページの URL などが Cloudflare に送られ、Cloudflare が取り扱います（原稿は送られません）。詳しくは Cloudflare のプライバシーポリシー（<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">https://www.cloudflare.com/privacypolicy/</a>）をご覧ください。</p>
+<h3>フォントの読み込み（Google Fonts）</h3>
+<p>本ツールは、端末にない書体（フォント）を、Google LLC のサービス「Google Fonts」から読み込みます。読み込むのは、次のときだけです。初めの設定（端末の書体）のままなら読み込みません。</p>
+<ul>
+<li>本文・表紙・印刷用データに、Google Fonts の書体を選んだとき</li>
+<li>フォントや表紙の書体の一覧（見本）を表示したとき</li>
+<li>Google Fonts の書体を選んだ印刷用データ（HTML）を開いたとき</li>
+</ul>
+<p>このとき、利用者の IP アドレス・ブラウザの種類などが Google に送られます。原稿の文章は送られません（見本の表示では、決まった見本の文字だけを指定します）。本ツールの画面からの読み込みでは、どのページから読み込んだか（リファラー）を送らない設定にしています。詳しくは Google のプライバシーポリシー（<a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a>）をご覧ください。</p>
+
+<h2>5. AI を使った原稿の取り込み</h2>
+<p>「AIを使って原稿を取り込む」では、本ツールが表示する指示文を、利用者が自分で外部の AI ツールに渡します。本ツールから AI のサービスに、原稿や情報を送ることはありません。本ツールには AI の機能はありません。外部の AI ツールに原稿を渡すときは、そのツールでのデータの取り扱い（保存や学習への利用など）を、ご自身でご確認ください。</p>
+
+<h2>6. このポリシーの変更</h2>
+<p>このポリシーは、必要に応じて変更することがあります。変更した場合は、このページで新しい内容と日付をお知らせします。</p>
+
+<h2>7. お問い合わせ</h2>
+<p>このポリシーや本ツールでの情報の取り扱いについてのお問い合わせは、次のメールアドレスまでお願いします。</p>
+<p>けんちくぶ！<br><a href="mailto:caita.kenchiku.club@gmail.com">caita.kenchiku.club@gmail.com</a></p>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="meta">Novel Library Manager (a novel-writing tool; browser version and local version)<br>Operator: Kenchikubu!<br>Effective date: December 27, 2026</p>
+
+<p>This policy explains how Kenchikubu! ("we") handles information in the novel-writing tool "Novel Library Manager" (the "Tool"). The Tool has a "browser version" that you open in a web browser and a "local version" that runs on your own computer. If the Japanese and English versions differ, the Japanese version prevails.</p>
+
+<h2>1. Information we collect</h2>
+<p>The Tool has no sign-up or login. We do not collect your real name, email address, phone number or location.</p>
+<p>The Tool never sends your manuscripts or work information to our servers. The browser version has no server that receives manuscripts (it only delivers the files of the app). The Tool contains no advertising and no analytics.</p>
+
+<h2>2. Information stored only on your device</h2>
+<h3>Browser version</h3>
+<p>The browser version stores the following in your browser:</p>
+<ul>
+<li>When you turn on "Save in this browser" in the settings: the manuscripts and information of your works, episodes and chapters, the trash, and the edit history of episodes (in the browser's IndexedDB)</li>
+<li>Display settings (theme, font, text size, toolbar, etc.) and records of whether the save prompt or the reminder to export a sync file has been shown (in the browser's local storage)</li>
+</ul>
+<p>When saving is off, manuscripts exist only in that tab (in memory) and disappear when you close the page. Saved manuscripts are removed by "Delete all data on this device" in the settings, or by clearing the site data in your browser. Nothing is synchronized automatically with other devices or browsers.</p>
+<h3>Local version</h3>
+<p>The local version runs on your computer and stores manuscripts and settings in a database on that computer.</p>
+
+<h2>3. Files you export yourself</h2>
+<p>Files exported from the Tool, such as sync files, work data, TXT and print data, are saved on your device. Where you keep them afterwards (for example, Google Drive) and whom you share them with is up to you. "Open Google Drive" only opens Google Drive in a new tab; the Tool does not connect to Google Drive or send files to it.</p>
+<p>Importing a ZIP exported from "Shosetsuka ni Naro", work data or a sync file is done entirely on your device.</p>
+
+<h2>4. Information sent to third parties</h2>
+<h3>Delivery of the pages (browser version)</h3>
+<p>The browser version is delivered by Cloudflare Workers, a service of Cloudflare, Inc. When you open the page, your IP address, browser type, the URL of the page and similar information are sent to and handled by Cloudflare for delivery (your manuscripts are not sent). See Cloudflare's privacy policy: <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">https://www.cloudflare.com/privacypolicy/</a></p>
+<h3>Loading fonts (Google Fonts)</h3>
+<p>The Tool loads typefaces that are not on your device from Google Fonts, a service of Google LLC, only in the following cases. With the initial setting (your device's typeface), nothing is loaded.</p>
+<ul>
+<li>When you choose a Google Fonts typeface for the body text, a cover or print data</li>
+<li>When the list (samples) of fonts or cover typefaces is shown</li>
+<li>When you open print data (HTML) that uses a Google Fonts typeface</li>
+</ul>
+<p>In these cases, your IP address, browser type and similar information are sent to Google. The text of your manuscripts is not sent (the samples request only fixed sample characters). Requests from the Tool's screens are set not to send the referring page (referrer). See Google's privacy policy: <a href="https://policies.google.com/privacy" rel="noopener">https://policies.google.com/privacy</a></p>
+
+<h2>5. Importing manuscripts with AI</h2>
+<p>With "Import manuscripts using AI", you yourself pass the instructions shown by the Tool to an external AI tool. The Tool sends no manuscripts or information to any AI service, and the Tool has no AI features. Before giving your manuscripts to an external AI tool, please check how that tool handles data (storage, use for training, etc.).</p>
+
+<h2>6. Changes to this policy</h2>
+<p>We may change this policy when necessary. If we do, we will post the new content and date on this page.</p>
+
+<h2>7. Contact</h2>
+<p>For questions about this policy or how the Tool handles information, please contact:</p>
+<p>Kenchikubu!<br><a href="mailto:caita.kenchiku.club@gmail.com">caita.kenchiku.club@gmail.com</a></p>
+</section>
+</main>
+</body>
+</html>
