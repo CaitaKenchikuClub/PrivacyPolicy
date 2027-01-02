@@ -10,7 +10,7 @@ GitHub Pages で公開し、各ゲームのアプリ内リンク・Google Play�
 | ブロッ校長！（Android） | [`burokocho/`](burokocho/) | https://caitakenchikuclub.github.io/PrivacyPolicy/burokocho/ |
 | ノベル・パレット（Android） | [`novelpalette/`](novelpalette/) | https://caitakenchikuclub.github.io/PrivacyPolicy/novelpalette/ |
 | Novel Library Manager（小説の執筆ツール。ブラウザ版・ローカル版） | [`novellibrarymanager/`](novellibrarymanager/) | https://caitakenchikuclub.github.io/PrivacyPolicy/novellibrarymanager/ |
-| Novel Library Manager Google ドライブ連携版（許可した人だけが使う版） | [`novellibrarymanager-drive/`](novellibrarymanager-drive/) | https://caitakenchikuclub.github.io/PrivacyPolicy/novellibrarymanager-drive/ |
+| Novel Library Manager ドライブ同期版（許可した人だけが使う版） | [`novellibrarymanager-drive/`](novellibrarymanager-drive/) | https://caitakenchikuclub.github.io/PrivacyPolicy/novellibrarymanager-drive/ |
 
 ## フォルダ構成
 
@@ -24,7 +24,7 @@ novelpalette/                   ノベル・パレット ―あなたの小説�
   index.html                    プライバシーポリシー本体（日本語・英語。フォントは端末のものを使う）
 novellibrarymanager/            Novel Library Manager（小説の執筆ツール）
   index.html                    プライバシーポリシー本体（日本語・英語。フォントは端末のものを使う）
-novellibrarymanager-drive/      Novel Library Manager Google ドライブ連携版
+novellibrarymanager-drive/      Novel Library Manager ドライブ同期版
   index.html                    プライバシーポリシー本体（日本語・英語。フォントは端末のものを使う）
 ```
 
