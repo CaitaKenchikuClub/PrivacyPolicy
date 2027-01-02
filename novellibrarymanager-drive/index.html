@@ -27,7 +27,7 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 <main>
 <p class="lang"><a href="#en">English version below</a></p>
 <h1>プライバシーポリシー</h1>
-<p class="meta">Novel Library Manager Google ドライブ連携版（小説の執筆ツール）<br>運営者：けんちくぶ！<br>制定日：2026年12月31日<br>改定日：2027年1月1日（端末に保存するものに「復元する前の控え」を追記し〔2章〕、ログアウトの場所の案内を直しました〔5章〕）</p>
+<p class="meta">Novel Library Manager Google ドライブ連携版（小説の執筆ツール）<br>運営者：けんちくぶ！<br>制定日：2026年12月31日<br>改定日：2027年1月2日（使える人の確認の方法と、そのために運営者が保管する情報を書き直しました〔1・3・4・5章〕）</p>
 
 <p>けんちくぶ！（以下「運営者」）は、小説の執筆ツール「Novel Library Manager」の Google ドライブ連携版（<code>novellibrarymanager-drive</code> で始まるアドレスのバージョン。試験用を含みます。以下「連携版」）での利用者の情報の取り扱いについて、以下のとおり定めます。連携版は、運営者が許可した Google アカウントでログインし、利用者自身の Google ドライブを通して、端末の間で原稿をそろえるバージョンです。</p>
 <p>ログインのないブラウザ版とローカル版については、<a href="../novellibrarymanager/">Novel Library Manager のプライバシーポリシー</a>をご覧ください。</p>
@@ -35,7 +35,7 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 <h2>1. Google から受け取る情報と、使う目的</h2>
 <p>「Google でログイン」を押して許可したときに、次のものを Google から受け取ります。</p>
 <ul>
-<li><b>メールアドレスと、Google アカウントを見分けるための番号</b>：許可した利用者かどうかの確認、ログイン中のアカウントの画面への表示、前と違うアカウントでの同期に気づくために使います。ほかの目的（連絡・広告など）には使いません。</li>
+<li><b>メールアドレスと、Google アカウントを見分けるための番号</b>：利用を認めた方かどうかの確認と登録、ログイン中のアカウントの画面への表示、前と違うアカウントでの同期に気づくために使います。ほかの目的（連絡・広告など）には使いません。</li>
 <li><b>Google ドライブを使う許可</b>：連携版が作ったフォルダとファイルだけを扱う許可（drive.file）です。ドライブにあるほかのファイルを見たり、変えたりすることはできません。</li>
 </ul>
 <p>連携版には、広告やアクセス解析の仕組みはありません。</p>
@@ -54,14 +54,21 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 
 <h2>3. ログインの情報の保存と期間</h2>
 <p>ログインを続けるための情報（Google が発行した許可と、1章のメールアドレス・番号から作った情報）は、暗号化して、利用者のブラウザの Cookie に入れます。期限はログインから90日です。ログインの途中だけ使う Cookie（10分）もあります。</p>
-<p>運営者のサーバーは、ログインと許可の更新のときにこれらを一時的に処理しますが、保存も記録もしません。利用を許可する人のメールアドレスの一覧は、運営者がサーバーの設定に保管し、許可をやめたときに消します。</p>
+<p>運営者のサーバーは、ログインと許可の更新のときにこれらを一時的に処理しますが、下のものを除いて、保存も記録もしません。</p>
+<p>運営者は、使える人を確かめるために、次のものをサーバー（Cloudflare）に保管します。原稿は含みません。</p>
+<ul>
+<li><b>使える人の登録</b>：メールアドレス、登録した日時、登録のしかた。初めて使うときに、運営者が伝えた「あいことば」を入力すると登録します（運営者がメールアドレスを登録することもあります）。連携版の提供を終えるとき、または利用者から削除の依頼があったときに消します。</li>
+<li><b>利用をお断りした人の記録</b>：メールアドレスと、日時などのメモ。お断りを続ける必要がなくなったときに消します。</li>
+<li><b>あいことばを間違えた回数</b>：アカウントを見分けるための番号から作った記号と回数。最後に間違えてから1時間で、自動で消えます。</li>
+</ul>
+<p>入力されたあいことばは、確かめるためだけに使い、保存しません。</p>
 
 <h2>4. 外部への情報の送信</h2>
 <p>運営者は、Google から受け取った情報を、売ったり、広告に使ったり、第三者に提供したりしません（下の配信とログインの処理の委託先を除きます）。</p>
 <h3>Google の API の利用</h3>
 <p>連携版が Google の API から受け取った情報の利用は、<a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API サービスのユーザーデータに関するポリシー</a>（限定的な使用の要件を含みます）に従います。Google ドライブに保存したファイルは、<a href="https://policies.google.com/privacy" rel="noopener">Google のプライバシーポリシー</a>に従って取り扱われます。</p>
 <h3>ページの配信とログインの処理（Cloudflare）</h3>
-<p>連携版の配信とログインの処理には、Cloudflare, Inc. のサービス「Cloudflare Workers」を使っています。このとき、利用者の IP アドレス・ブラウザの種類・開いたページの URL などが Cloudflare に送られ、Cloudflare が取り扱います（原稿は送られません）。詳しくは<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare のプライバシーポリシー</a>をご覧ください。</p>
+<p>連携版の配信とログインの処理には、Cloudflare, Inc. のサービス「Cloudflare Workers」を使っています。このとき、利用者の IP アドレス・ブラウザの種類・開いたページの URL などが Cloudflare に送られ、Cloudflare が取り扱います（原稿は送られません）。3章の、使える人を確かめるための情報も、Cloudflare のサービス「Workers KV」に保管します。詳しくは<a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare のプライバシーポリシー</a>をご覧ください。</p>
 <h3>フォントの読み込み（Google Fonts）</h3>
 <p>連携版は、端末にない書体（フォント）を、Google LLC のサービス「Google Fonts」から読み込みます。読み込むのは、次のときだけです。初めの設定（端末の書体）のままなら読み込みません。</p>
 <ul>
@@ -76,6 +83,7 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 <li><b>ログアウト</b>：設定の「Google ドライブ連携」の「ログアウト」を押すと、Google の許可を取り消し、Cookie を消します。</li>
 <li><b>Google の側で許可を取り消す</b>：<a href="https://myaccount.google.com/connections" rel="noopener">Google アカウントの「サードパーティ製のアプリとサービス」</a>から、連携版の許可を取り消せます。</li>
 <li><b>ドライブの原稿</b>：Google ドライブの「NovelLibrary」フォルダを、利用者が削除してください。</li>
+<li><b>使える人の登録</b>：ログアウトしても残ります。消したいときは、下のお問い合わせ先にご連絡ください。</li>
 <li><b>端末の原稿</b>：設定の「この端末のデータをすべて消す」や、ブラウザのサイトのデータの削除で消えます（Google ドライブの原稿は消えません）。</li>
 </ul>
 
@@ -96,7 +104,7 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Novel Library Manager, Google Drive edition (a novel-writing tool)<br>Operator: Kenchikubu!<br>Effective date: December 31, 2026<br>Last updated: January 1, 2027 (added the copy kept before a restore [section 2] and corrected where to sign out [section 5])</p>
+<p class="meta">Novel Library Manager, Google Drive edition (a novel-writing tool)<br>Operator: Kenchikubu!<br>Effective date: December 31, 2026<br>Last updated: January 2, 2027 (rewrote how we check who may use the Tool and what we keep for that purpose [sections 1, 3, 4 and 5])</p>
 
 <p>This policy explains how Kenchikubu! ("we") handles information in the Google Drive edition of the novel-writing tool "Novel Library Manager" (the edition whose address begins with <code>novellibrarymanager-drive</code>, including the test one; the "Tool"). You sign in to the Tool with a Google account that we have allowed, and it keeps your manuscripts the same on your devices through your own Google Drive. If the Japanese and English versions differ, the Japanese version prevails.</p>
 <p>For the browser version without sign-in and the local version, see the <a href="../novellibrarymanager/#en">privacy policy of Novel Library Manager</a>.</p>
@@ -104,7 +112,7 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 <h2>1. What we receive from Google, and why</h2>
 <p>When you press "Google でログイン" (sign in with Google) and give permission, we receive the following from Google.</p>
 <ul>
-<li><b>Your email address and the number that identifies your Google account</b>: used to check that you are an allowed user, to show the signed-in account on the screen, and to notice when you sync with a different account. They are not used for any other purpose, such as contacting you or advertising.</li>
+<li><b>Your email address and the number that identifies your Google account</b>: used to check and register that you are allowed to use the Tool, to show the signed-in account on the screen, and to notice when you sync with a different account. They are not used for any other purpose, such as contacting you or advertising.</li>
 <li><b>Permission to use Google Drive</b>: only for the folder and files created by the Tool (drive.file). It cannot see or change any other files in your Drive.</li>
 </ul>
 <p>The Tool contains no advertising and no analytics.</p>
@@ -123,14 +131,21 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 
 <h2>3. Sign-in information and how long it is kept</h2>
 <p>The information that keeps you signed in (the permission issued by Google, and information made from the email address and number in section 1) is encrypted and stored in a cookie in your browser. It expires 90 days after you sign in. Another cookie (10 minutes) is used only during sign-in.</p>
-<p>Our server processes this information temporarily when you sign in and when the permission is renewed, but does not store or log it. We keep the list of email addresses of allowed users in the server settings, and remove an address when we stop allowing that user.</p>
+<p>Our server processes this information temporarily when you sign in and when the permission is renewed, but does not store or log it, except for the following.</p>
+<p>To check who may use the Tool, we keep the following on our server (Cloudflare). It does not include manuscripts.</p>
+<ul>
+<li><b>Registration of allowed users</b>: email address, date and time of registration, and how it was registered. You are registered when you enter the passphrase we gave you on first use (we may also register an address ourselves). We delete it when we stop offering the Tool or when you ask us to.</li>
+<li><b>Record of users we have refused</b>: email address and a note such as the date. We delete it when it is no longer necessary to refuse the user.</li>
+<li><b>Number of wrong passphrase entries</b>: a code made from the number that identifies your account, and the count. It is deleted automatically one hour after the last wrong entry.</li>
+</ul>
+<p>The passphrase you enter is used only for checking and is not stored.</p>
 
 <h2>4. Information sent to third parties</h2>
 <p>We do not sell the information received from Google, use it for advertising, or provide it to third parties (except the provider that delivers the Tool and processes sign-in, described below).</p>
 <h3>Use of Google APIs</h3>
 <p>The Tool's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. Files saved in Google Drive are handled under <a href="https://policies.google.com/privacy" rel="noopener">Google's privacy policy</a>.</p>
 <h3>Delivery of the pages and sign-in (Cloudflare)</h3>
-<p>The Tool is delivered, and sign-in is processed, by Cloudflare Workers, a service of Cloudflare, Inc. Your IP address, browser type, the URL of the page and similar information are sent to and handled by Cloudflare (your manuscripts are not sent). See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>.</p>
+<p>The Tool is delivered, and sign-in is processed, by Cloudflare Workers, a service of Cloudflare, Inc. Your IP address, browser type, the URL of the page and similar information are sent to and handled by Cloudflare (your manuscripts are not sent). The information in section 3 used to check who may use the Tool is also stored in its service, Workers KV. See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener">Cloudflare's privacy policy</a>.</p>
 <h3>Loading fonts (Google Fonts)</h3>
 <p>The Tool loads typefaces that are not on your device from Google Fonts, a service of Google LLC, only in the following cases. With the initial setting (your device's typeface), nothing is loaded.</p>
 <ul>
@@ -145,6 +160,7 @@ hr{border:0;border-top:2px dashed var(--line);margin:40px 0 8px}
 <li><b>Sign out</b>: the sign-out button ("ログアウト") under "Google ドライブ連携" in the settings revokes the Google permission and removes the cookie.</li>
 <li><b>Revoke from Google</b>: you can also remove the permission in <a href="https://myaccount.google.com/connections" rel="noopener">your Google Account's third-party connections</a>.</li>
 <li><b>Manuscripts in Drive</b>: delete the "NovelLibrary" folder in your Google Drive.</li>
+<li><b>Registration of allowed users</b>: it remains after you sign out. To have it deleted, contact us at the address below.</li>
 <li><b>Manuscripts on your device</b>: removed by "この端末のデータをすべて消す" (delete all data on this device) in the settings, or by clearing the site data in your browser. The files in Google Drive are not deleted.</li>
 </ul>
 
